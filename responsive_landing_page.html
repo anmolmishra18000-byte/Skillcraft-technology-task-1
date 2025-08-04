@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive Landing Page</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+    nav {
+      background-color: #333;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 15px 0;
+      transition: background-color 0.3s ease;
+    }
+    nav.scrolled {
+      background-color: #222;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      padding: 8px 15px;
+      transition: background 0.3s, color 0.3s;
+    }
+    nav a:hover {
+      background-color: white;
+      color: #333;
+      border-radius: 5px;
+    }
+    header {
+      height: 100vh;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 40px;
+    }
+    section {
+      padding: 100px 20px;
+      height: 100vh;
+    }
+    #about { background-color: #f4f4f4; }
+    #services { background-color: #ddd; }
+    #contact { background-color: #bbb; }
+  </style>
+</head>
+<body>
+
+  <nav id="navbar">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header id="home">
+    Welcome to My Landing Page
+  </header>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>This section contains information about the website.</p>
+  </section>
+
+  <section id="services">
+    <h2>Services</h2>
+    <p>Details about services offered.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Contact form and details go here.</p>
+  </section>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+  </script>
+
+</body>
+</html>
